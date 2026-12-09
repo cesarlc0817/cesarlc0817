@@ -1,26 +1,24 @@
-<div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B3D91,100:00B4D8&height=220&section=header&text=César%20Luis%20López%20Camargo&fontSize=42&fontColor=FFFFFF&fontAlignY=40&desc=Data%20Analytics%20·%20Business%20Intelligence%20·%20Data%20Engineering%20·%20AI%20%26%20Automation&descSize=16&descAlignY=60&animation=fadeIn" width="100%" />
 
 # Conectamos datos, impulsamos decisiones
 
-### Industrial Engineer | Data Analytics | Business Intelligence | Data Engineering
+### Industrial Engineer • Data Analytics • Business Intelligence • Data Engineering
 
 Transforming operational, financial and business data into actionable insights through analytics, automation and artificial intelligence.
 
 <br>
 
-<img src="https://img.shields.io/badge/Data%20Analytics-0B3D91?style=for-the-badge" />
-<img src="https://img.shields.io/badge/Business%20Intelligence-0077B6?style=for-the-badge" />
-<img src="https://img.shields.io/badge/Data%20Engineering-00B4D8?style=for-the-badge" />
-<img src="https://img.shields.io/badge/AI%20%26%20Automation-48CAE4?style=for-the-badge&logoColor=black" />
+<img src="https://img.shields.io/badge/Data_Analytics-0B3D91?style=for-the-badge" />
+<img src="https://img.shields.io/badge/Business_Intelligence-0077B6?style=for-the-badge" />
+<img src="https://img.shields.io/badge/Data_Engineering-00B4D8?style=for-the-badge" />
+<img src="https://img.shields.io/badge/AI_%26_Automation-48CAE4?style=for-the-badge&logoColor=black" />
 
 <br>
 
-<img src="https://img.shields.io/badge/Medellín%2C%20Colombia-555555?style=flat-square&logo=googlemaps&logoColor=white" />
-<img src="https://img.shields.io/badge/SynaptIA%20Systems-0B3D91?style=flat-square" />
-<img src="https://img.shields.io/badge/Open%20to-Data%20%26%20AI%20Opportunities-2E7D32?style=flat-square" />
-<img src="https://komarev.com/ghpvc/?username=TU_USUARIO&label=Profile%20Views&color=0077B6&style=flat-square" />
+<img src="https://img.shields.io/badge/Medellin,_Colombia-555555?style=flat-square&logo=googlemaps&logoColor=white" />
+<img src="https://img.shields.io/badge/SynaptIA_Systems-0B3D91?style=flat-square" />
+<img src="https://img.shields.io/badge/Open_to-Data_&_AI_Opportunities-2E7D32?style=flat-square" />
+<img src="https://komarev.com/ghpvc/?username=cesarlc0817&label=Profile+Views&color=0077B6&style=flat-square" />
 
 </div>
 
@@ -30,24 +28,27 @@ Transforming operational, financial and business data into actionable insights t
 
 I am an Industrial Engineer specialized in Data Analytics, Business Intelligence and Digital Transformation.
 
-My experience combines financial analysis, treasury operations, logistics, business operations and administrative management with data-driven technologies to support strategic decision-making.
+My professional experience combines finance, treasury, logistics, operations and administrative management with data-driven technologies to support better business decisions.
 
-I focus on helping organizations transform fragmented information into reliable, scalable and actionable insights through:
+I focus on transforming fragmented information into reliable, scalable and actionable insights through analytics, automation and artificial intelligence.
+
+Currently, I work on initiatives involving:
 
 - Data Analytics
 - Business Intelligence
 - Data Engineering
+- Process Optimization
 - Automation
 - Artificial Intelligence
-- Process Optimization
+- Operational Excellence
 
-Currently, I work on initiatives involving analytics, automation and applied AI while developing **SynaptIA Systems**, a data and AI solutions initiative focused on practical business impact.
+I am also building **SynaptIA Systems**, an initiative focused on applying Data Analytics, Business Intelligence and Artificial Intelligence to real business challenges.
 
 ---
 
 # Technology Stack
 
-## Analytics & Business Intelligence
+## Analytics & BI
 
 <p>
 <img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black"/>
@@ -56,7 +57,7 @@ Currently, I work on initiatives involving analytics, automation and applied AI 
 <img src="https://img.shields.io/badge/Microsoft_Fabric-0078D4?style=for-the-badge&logo=microsoft&logoColor=white"/>
 </p>
 
-## Data & Programming
+## Data
 
 <p>
 <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
@@ -65,7 +66,7 @@ Currently, I work on initiatives involving analytics, automation and applied AI 
 <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white"/>
 </p>
 
-## AI & Machine Learning
+## AI & Automation
 
 <p>
 <img src="https://img.shields.io/badge/Machine_Learning-0B3D91?style=for-the-badge&logo=scikitlearn&logoColor=white"/>
@@ -97,11 +98,11 @@ Currently, I work on initiatives involving analytics, automation and applied AI 
 
 ✅ Data Engineering
 
-✅ Process Improvement
+✅ Process Optimization
 
 ✅ Automation Solutions
 
-✅ AI Agents & LLM Applications
+✅ Artificial Intelligence
 
 ✅ Project Management
 
@@ -110,13 +111,13 @@ Currently, I work on initiatives involving analytics, automation and applied AI 
 # Current Focus
 
 - Microsoft Fabric
-- Analytics Engineering
 - Data Engineering
-- Generative AI
+- Analytics Engineering
 - AI Agents
+- Generative AI
+- Enterprise Automation
 - Business Intelligence Solutions
 - End-to-End Data Projects
-- Enterprise Data Architecture
 
 ---
 
@@ -125,12 +126,12 @@ Currently, I work on initiatives involving analytics, automation and applied AI 
 - Data Analytics
 - Business Intelligence
 - Data Engineering
-- Financial Analytics
 - Artificial Intelligence
-- Enterprise Automation
+- Financial Analytics
+- Automation
+- Operations Excellence
+- Process Improvement
 - Digital Transformation
-- Process Optimization
-- Decision Intelligence
 
 ---
 
@@ -138,17 +139,9 @@ Currently, I work on initiatives involving analytics, automation and applied AI 
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=TU_USUARIO&show_icons=true&hide_border=true&include_all_commits=true&count_private=true&theme=github_dark"/>
+<img height="170em" src="https://github-readme-stats.vercel.app/api?username=cesarlc0817&show_icons=true&hide_border=true&theme=github_dark&count_private=true"/>
 
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=TU_USUARIO&layout=compact&hide_border=true&theme=github_dark"/>
-
-<br><br>
-
-<img src="https://streak-stats.demolab.com?user=TU_USUARIO&theme=github-dark-blue&hide_border=true" />
-
-<br><br>
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=TU_USUARIO&theme=react-dark&hide_border=true&bg_color=0D1117&color=48CAE4&line=0077B6&point=FFFFFF&area=true" />
+<img height="170em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=cesarlc0817&layout=compact&hide_border=true&theme=github_dark"/>
 
 </div>
 
@@ -156,34 +149,36 @@ Currently, I work on initiatives involving analytics, automation and applied AI 
 
 # Certifications & Education
 
-### 🎓 Education
+### Education
 
-**Industrial Engineer**  
+🎓 Industrial Engineer  
 Universidad de Córdoba
 
-**Specialization in Project Management** *(In Progress)*
+🎓 Specialization in Project Management *(In Progress)*
 
 ---
 
-### 🏆 Certifications
+### Certifications
 
-- Microsoft Power BI Data Analyst
-- Cisco Data Analytics Essentials
-- Microsoft Learn Certifications
-- Data Analytics Programs
-- Continuous Learning in AI, Data & Analytics
+
+🏆 Cisco Data Analytics Essentials
+
+🏆 Microsoft Learn Certifications
+
+🏆 Continuous Learning in Data, Analytics and AI
 
 ---
 
 # Learning Journey
 
-I believe in continuous learning through:
+Currently exploring:
 
-- Real-world business projects
-- Analytics and BI solutions
-- AI experimentation
-- Data Engineering practices
-- Microsoft ecosystem technologies
+- Microsoft Fabric
+- Data Engineering
+- Analytics Engineering
+- AI Agents
+- Generative AI
+- Enterprise AI Solutions
 
 ---
 
@@ -191,12 +186,8 @@ I believe in continuous learning through:
 
 <div align="center">
 
-<a href="https://www.linkedin.com/in/cesarlopezcamargo/">
+<a href="https://www.linkedin.com/in/cesarluislopezcamargo">
 <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
-
-<a href="mailto:cesarluislopezc@gmail.com">
-<img src="https://img.shields.io/badge/Email-0B3D91?style=for-the-badge&logo=gmail&logoColor=white"/>
 </a>
 
 </div>
@@ -205,7 +196,7 @@ I believe in continuous learning through:
 
 <div align="center">
 
-**César Luis López Camargo**
+### César Luis López Camargo
 
 Data Analytics • Business Intelligence • Data Engineering • AI & Automation
 
@@ -215,6 +206,6 @@ Data Analytics • Business Intelligence • Data Engineering • AI & Automatio
 
 <br>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00B4D8,100:0B3D91&height=100&section=footer" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&height=100&section=footer&color=gradient&customColorList=12,2,20"/>
 
 </div>

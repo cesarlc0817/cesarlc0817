@@ -179,7 +179,7 @@ Currently exploring:
 
 <div align="center">
 
-<a href="https://www.linkedin.com/in/cesarluislopezcamargo">
+<a href="[https://www.linkedin.com/in/cesarluislopezcamargo](https://www.linkedin.com/in/cesarlopezcamargo/)">
 <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
 

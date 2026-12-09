@@ -1,4 +1,6 @@
-
+<div align="center">
+  <img src="README-assets/Banner1.png" alt="Banner César Luis López Camargo" width="100%">
+</div>
 
 # Conectamos datos, impulsamos decisiones
 

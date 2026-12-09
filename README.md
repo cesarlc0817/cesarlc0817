@@ -137,15 +137,6 @@ I am also building **SynaptIA Systems**, an initiative focused on applying Data 
 
 ---
 
-# GitHub Statistics
-
-<div align="center">
-
-<img height="170em" src="https://github-readme-stats.vercel.app/api?username=cesarlc0817&show_icons=true&hide_border=true&theme=github_dark&count_private=true"/>
-
-<img height="170em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=cesarlc0817&layout=compact&hide_border=true&theme=github_dark"/>
-
-</div>
 
 ---
 
